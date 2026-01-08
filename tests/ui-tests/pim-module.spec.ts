@@ -1,6 +1,6 @@
 import { expect } from '@playwright/test';
-import { test } from '../fixtures/hooks-fixture';
-import pimModuleData from '../data/pim-module-data.json';
+import { test } from '../../fixtures/hooks-fixture';
+import pimModuleData from '../../data/pim-module-data.json';
 
 test('[PIM] Verify that a new employee is successfully created under the PIM module', {
     tag: ['@UI', '@UAT'],

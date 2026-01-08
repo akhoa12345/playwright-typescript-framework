@@ -13,7 +13,8 @@
     "test_demo_ui": "cross-env ENV_NAME=demo npx playwright test --ui",
     "test_uat_chrome_headed": "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed --grep=@UAT",
     "test_demo_chrome_headed_visual": "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed --grep=@VISUAL",
-    "test_demo_chrome_headless_lastfail": "cross-env ENV_NAME=demo npx playwright test --project=chromium --last-failed"
+    "test_demo_chrome_headless_lastfail": "cross-env ENV_NAME=demo npx playwright test --project=chromium --last-failed",
+    "test_demo_api": "cross-env ENV_NAME=demo npx playwright test --project=apiTest"
   },
   "keywords": [],
   "author": "",
